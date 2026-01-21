@@ -1,0 +1,176 @@
+{
+    "extensionName": {
+        "message": "Tagkarten Inbox"
+    },
+    "extensionDescription": {
+        "message": "Zeigt Tag-Zusammenfassungskarten oberhalb der Nachrichtenliste in der Kartenansicht."
+    },
+    "optionsTitle": {
+        "message": "Tagkarten-Optionen"
+    },
+    "optionsHeading": {
+        "message": "Tagkarten"
+    },
+    "optionsSubheading": {
+        "message": "Lege fest, welche Tags in der Kartenansicht zusammengefasst werden."
+    },
+    "sectionTags": {
+        "message": "Tags"
+    },
+    "sectionData": {
+        "message": "Daten"
+    },
+    "sectionVisibility": {
+        "message": "Sichtbarkeit"
+    },
+    "sectionAppearance": {
+        "message": "Darstellung"
+    },
+    "sectionPreview": {
+        "message": "Live-Vorschau"
+    },
+    "sectionExamplePreview": {
+        "message": "Beispielvorschau"
+    },
+    "sectionIcons": {
+        "message": "Icons"
+    },
+    "iconsHelp": {
+        "message": "Lege das linke Markierungs-Icon für jeden ausgewählten Tag fest."
+    },
+    "examplePreviewHelp": {
+        "message": "Statische Beispieldaten, um Überlauf zu zeigen."
+    },
+    "examplePreviewSource": {
+        "message": "Beispieldaten"
+    },
+    "labelPreviewBase": {
+        "message": "Vorschau basiert auf"
+    },
+    "previewBaseUnified": {
+        "message": "Sammelordner Posteingang"
+    },
+    "previewBaseActive": {
+        "message": "Aktueller Ordner"
+    },
+    "previewBaseInbox": {
+        "message": "Posteingang"
+    },
+    "previewBaseSelected": {
+        "message": "Ausgewählter Ordner"
+    },
+    "labelSelectedTags": {
+        "message": "Ausgewählte Tags"
+    },
+    "labelAddTag": {
+        "message": "Tag hinzufügen"
+    },
+    "exampleTagPrimary": {
+        "message": "Wichtig"
+    },
+    "exampleTagSecondary": {
+        "message": "Nachfassen"
+    },
+    "iconSelectLabel": {
+        "message": "Tag-Icon"
+    },
+    "iconAuto": {
+        "message": "Auto (nach Name)"
+    },
+    "iconCustom": {
+        "message": "Eigenes SVG"
+    },
+    "iconCustomLoaded": {
+        "message": "Eigenes SVG geladen"
+    },
+    "iconCustomEmpty": {
+        "message": "Kein eigenes SVG hochgeladen"
+    },
+    "iconsEmpty": {
+        "message": "Wähle oben Tags aus, um Icons festzulegen."
+    },
+    "labelScanDepth": {
+        "message": "Scantiefe (neueste Nachrichten)"
+    },
+    "labelVisibility": {
+        "message": "Karten anzeigen in"
+    },
+    "labelAllowedFolders": {
+        "message": "Erlaubte Ordner"
+    },
+    "labelMaxLines": {
+        "message": "Max. Zeilen"
+    },
+    "labelSenderStyle": {
+        "message": "Absender-Stil"
+    },
+    "senderStyleText": {
+        "message": "Text"
+    },
+    "senderStyleChip": {
+        "message": "Chips"
+    },
+    "labelHideTagged": {
+        "message": "Getaggte Nachrichten in der Liste ausblenden (nur visuell)"
+    },
+    "labelShowCounts": {
+        "message": "Ungelesen-Zähler anzeigen"
+    },
+    "labelShowTagColorAccent": {
+        "message": "Tag-Farbakzent anzeigen"
+    },
+    "labelShowReadSenders": {
+        "message": "Gelesene Absender nach ungelesenen anzeigen"
+    },
+    "visibilityAllFolders": {
+        "message": "Alle Ordner"
+    },
+    "visibilityAllInboxes": {
+        "message": "Alle Posteingänge"
+    },
+    "visibilityOnlySpecific": {
+        "message": "Nur bestimmte Ordner"
+    },
+    "selectTagPlaceholder": {
+        "message": "Tag auswählen"
+    },
+    "noCards": {
+        "message": "Keine Tagkarten vorhanden."
+    },
+    "previewBasedOnUnifiedInbox": {
+        "message": "Basis: Sammelordner Posteingang"
+    },
+    "previewBasedOnActiveFolder": {
+        "message": "Basis: Aktueller Ordner"
+    },
+    "previewBasedOnInbox": {
+        "message": "Basis: Posteingang"
+    },
+    "previewBasedOnSelected": {
+        "message": "Basis: Ausgewählter Ordner"
+    },
+    "previewBasedOnUnknown": {
+        "message": "Basis: (nicht verfügbar)"
+    },
+    "foldersLoading": {
+        "message": "Ordner werden geladen…"
+    },
+    "foldersGroupUnified": {
+        "message": "Sammelordner"
+    },
+    "folderTypeInbox": {
+        "message": "Posteingang"
+    },
+    "folderTypeFolder": {
+        "message": "Ordner"
+    },
+    "folderPrefixUnified": {
+        "message": "Sammelordner"
+    },
+    "folderPrefixAccount": {
+        "message": "Konto"
+    },
+    "previewNoUnread": {
+        "message": "Keine ungelesenen Nachrichten"
+    }
+}

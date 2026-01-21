@@ -1,0 +1,176 @@
+{
+    "extensionName": {
+        "message": "Tag Cards Inbox"
+    },
+    "extensionDescription": {
+        "message": "Show tag summary cards above the message list in card view."
+    },
+    "optionsTitle": {
+        "message": "Tag Cards Options"
+    },
+    "optionsHeading": {
+        "message": "Tag Cards"
+    },
+    "optionsSubheading": {
+        "message": "Configure which tags are summarized in card view."
+    },
+    "sectionTags": {
+        "message": "Tags"
+    },
+    "sectionData": {
+        "message": "Data"
+    },
+    "sectionVisibility": {
+        "message": "Visibility"
+    },
+    "sectionAppearance": {
+        "message": "Appearance"
+    },
+    "sectionPreview": {
+        "message": "Live preview"
+    },
+    "sectionExamplePreview": {
+        "message": "Example preview"
+    },
+    "sectionIcons": {
+        "message": "Icons"
+    },
+    "iconsHelp": {
+        "message": "Choose the left marker icon for each selected tag."
+    },
+    "examplePreviewHelp": {
+        "message": "Static sample data to demonstrate overflow."
+    },
+    "examplePreviewSource": {
+        "message": "Example data"
+    },
+    "labelPreviewBase": {
+        "message": "Preview based on"
+    },
+    "previewBaseUnified": {
+        "message": "Unified Inbox"
+    },
+    "previewBaseActive": {
+        "message": "Current folder"
+    },
+    "previewBaseInbox": {
+        "message": "Inbox"
+    },
+    "previewBaseSelected": {
+        "message": "Selected folder"
+    },
+    "labelSelectedTags": {
+        "message": "Selected tags"
+    },
+    "labelAddTag": {
+        "message": "Add tag"
+    },
+    "exampleTagPrimary": {
+        "message": "Important"
+    },
+    "exampleTagSecondary": {
+        "message": "Follow up"
+    },
+    "iconSelectLabel": {
+        "message": "Tag icon"
+    },
+    "iconAuto": {
+        "message": "Auto (by name)"
+    },
+    "iconCustom": {
+        "message": "Custom SVG"
+    },
+    "iconCustomLoaded": {
+        "message": "Custom SVG loaded"
+    },
+    "iconCustomEmpty": {
+        "message": "No custom SVG uploaded"
+    },
+    "iconsEmpty": {
+        "message": "Select tags above to configure their icons."
+    },
+    "labelScanDepth": {
+        "message": "Scan depth (newest messages)"
+    },
+    "labelVisibility": {
+        "message": "Show cards in"
+    },
+    "labelAllowedFolders": {
+        "message": "Allowed folders"
+    },
+    "labelMaxLines": {
+        "message": "Max lines"
+    },
+    "labelSenderStyle": {
+        "message": "Senders style"
+    },
+    "senderStyleText": {
+        "message": "Text"
+    },
+    "senderStyleChip": {
+        "message": "Chips"
+    },
+    "labelHideTagged": {
+        "message": "Hide tagged messages from list (visual only)"
+    },
+    "labelShowCounts": {
+        "message": "Show unread counts"
+    },
+    "labelShowTagColorAccent": {
+        "message": "Show tag color accent"
+    },
+    "labelShowReadSenders": {
+        "message": "Show read senders after unread"
+    },
+    "visibilityAllFolders": {
+        "message": "All folders"
+    },
+    "visibilityAllInboxes": {
+        "message": "All inboxes"
+    },
+    "visibilityOnlySpecific": {
+        "message": "Only specific folders"
+    },
+    "selectTagPlaceholder": {
+        "message": "Select a tag"
+    },
+    "noCards": {
+        "message": "No tag cards to show."
+    },
+    "previewBasedOnUnifiedInbox": {
+        "message": "Based on: Unified Inbox"
+    },
+    "previewBasedOnActiveFolder": {
+        "message": "Based on: Current folder"
+    },
+    "previewBasedOnInbox": {
+        "message": "Based on: Inbox"
+    },
+    "previewBasedOnSelected": {
+        "message": "Based on: Selected folder"
+    },
+    "previewBasedOnUnknown": {
+        "message": "Based on: (not available)"
+    },
+    "foldersLoading": {
+        "message": "Loading folders…"
+    },
+    "foldersGroupUnified": {
+        "message": "Unified folders"
+    },
+    "folderTypeInbox": {
+        "message": "Inbox"
+    },
+    "folderTypeFolder": {
+        "message": "Folder"
+    },
+    "folderPrefixUnified": {
+        "message": "Unified"
+    },
+    "folderPrefixAccount": {
+        "message": "Account"
+    },
+    "previewNoUnread": {
+        "message": "No unread messages"
+    }
+}

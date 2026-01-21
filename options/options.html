@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="optionsTitle"></title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1 data-i18n="optionsHeading"></h1>
+      <p data-i18n="optionsSubheading"></p>
+    </header>
+
+    <section class="card">
+      <h2 data-i18n="sectionTags"></h2>
+      <label class="field">
+        <span data-i18n="labelSelectedTags"></span>
+        <div id="selectedTags" class="tag-chip-list"></div>
+      </label>
+      <label class="field">
+        <span data-i18n="labelAddTag"></span>
+        <select id="tagPicker"></select>
+      </label>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="sectionIcons"></h2>
+      <p class="help-text" data-i18n="iconsHelp"></p>
+      <div id="iconConfigList" class="icon-config-list"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="sectionData"></h2>
+      <label class="field">
+        <span data-i18n="labelScanDepth"></span>
+        <input type="number" id="scanDepth" min="10" max="2000" />
+      </label>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="sectionVisibility"></h2>
+      <div class="field">
+        <span data-i18n="labelVisibility"></span>
+        <label class="radio">
+          <input type="radio" name="visibilityMode" value="allFolders" checked />
+          <span data-i18n="visibilityAllFolders"></span>
+        </label>
+        <label class="radio">
+          <input type="radio" name="visibilityMode" value="allInboxes" />
+          <span data-i18n="visibilityAllInboxes"></span>
+        </label>
+        <label class="radio">
+          <input type="radio" name="visibilityMode" value="onlySpecific" />
+          <span data-i18n="visibilityOnlySpecific"></span>
+        </label>
+      </div>
+      <div class="field">
+        <span data-i18n="labelAllowedFolders"></span>
+        <div id="allowedFolders" class="folder-list"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="sectionAppearance"></h2>
+      <label class="field">
+        <span data-i18n="labelMaxLines"></span>
+        <input type="number" id="maxLines" min="1" max="6" />
+      </label>
+      <label class="field">
+        <span data-i18n="labelSenderStyle"></span>
+        <select id="senderStyle">
+          <option value="text" data-i18n="senderStyleText"></option>
+          <option value="chip" data-i18n="senderStyleChip"></option>
+        </select>
+      </label>
+      <label class="field checkbox">
+        <input type="checkbox" id="showCounts" />
+        <span data-i18n="labelShowCounts"></span>
+      </label>
+      <label class="field checkbox">
+        <input type="checkbox" id="showTagColorAccent" />
+        <span data-i18n="labelShowTagColorAccent"></span>
+      </label>
+      <label class="field checkbox">
+        <input type="checkbox" id="showReadSenders" />
+        <span data-i18n="labelShowReadSenders"></span>
+      </label>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="sectionPreview"></h2>
+      <label class="field">
+        <span data-i18n="labelPreviewBase"></span>
+        <select id="previewBase">
+          <option value="unified" data-i18n="previewBaseUnified"></option>
+          <option value="active" data-i18n="previewBaseActive"></option>
+          <option value="inbox" data-i18n="previewBaseInbox"></option>
+          <option value="selected" data-i18n="previewBaseSelected"></option>
+        </select>
+      </label>
+      <div id="preview" class="preview"></div>
+      <div id="previewSource" class="preview-source"></div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="sectionExamplePreview"></h2>
+      <p class="help-text" data-i18n="examplePreviewHelp"></p>
+      <div id="examplePreview" class="preview"></div>
+      <div id="examplePreviewSource" class="preview-source"></div>
+    </section>
+  </main>
+
+  <script type="module" src="options.js"></script>
+</body>
+</html>

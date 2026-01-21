@@ -1,0 +1,56 @@
+{
+    "manifest_version": 3,
+    "name": "__MSG_extensionName__",
+    "description": "__MSG_extensionDescription__",
+    "version": "1.0.0",
+    "default_locale": "en",
+    "icons": {
+        "16": "images/icon_x16.png",
+        "32": "images/icon_x32.png",
+        "64": "images/icon_x64.png",
+        "128": "images/icon_x128.png",
+        "256": "images/icon_x256.png",
+        "512": "images/icon_x512.png"
+    },
+    "author": "BruckCode",
+    "background": {
+        "scripts": [
+            "js/background.js"
+        ],
+        "type": "module"
+    },
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "tags-show-in-inbox@bruckcode.de",
+            "strict_min_version": "147.0",
+            "strict_max_version": "147.*"
+        }
+    },
+    "permissions": [
+        "storage",
+        "messagesRead",
+        "accountsRead",
+        "messagesTagsList",
+        "accountsFolders"
+    ],
+    "options_ui": {
+        "page": "options/options.html",
+        "open_in_tab": true
+    },
+    "experiment_apis": {
+        "threadPaneTagCards": {
+            "schema": "experiments/threadPaneTagCards.schema.json",
+            "parent": {
+                "scopes": [
+                    "addon_parent"
+                ],
+                "paths": [
+                    [
+                        "threadPaneTagCards"
+                    ]
+                ],
+                "script": "experiments/threadPaneTagCards.js"
+            }
+        }
+    }
+}

@@ -1,0 +1,163 @@
+[
+    {
+        "namespace": "threadPaneTagCards",
+        "description": "Inject and manage tag card strip in Thunderbird thread pane.",
+        "functions": [
+            {
+                "name": "render",
+                "type": "function",
+                "parameters": [
+                    {
+                        "name": "payload",
+                        "type": "object",
+                        "properties": {
+                            "tabId": {
+                                "type": "integer"
+                            },
+                            "folderId": {
+                                "type": "string"
+                            },
+                            "settings": {
+                                "type": "object",
+                                "properties": {
+                                    "senderStyle": {
+                                        "type": "string"
+                                    },
+                                    "maxLines": {
+                                        "type": "integer"
+                                    },
+                                    "showCounts": {
+                                        "type": "boolean"
+                                    },
+                                    "showTagColorAccent": {
+                                        "type": "boolean"
+                                    },
+                                    "hideTaggedMessages": {
+                                        "type": "boolean"
+                                    }
+                                }
+                            },
+                            "cards": {
+                                "type": "array",
+                                "items": {
+                                    "type": "object",
+                                    "properties": {
+                                        "tagKey": {
+                                            "type": "string"
+                                        },
+                                        "tagName": {
+                                            "type": "string"
+                                        },
+                                        "tagColor": {
+                                            "type": "string"
+                                        },
+                                        "iconUrl": {
+                                            "type": "string"
+                                        },
+                                        "unreadCount": {
+                                            "type": "integer"
+                                        },
+                                        "overflowCount": {
+                                            "type": "integer"
+                                        },
+                                        "totalSenders": {
+                                            "type": "integer"
+                                        },
+                                        "senders": {
+                                            "type": "array",
+                                            "items": {
+                                                "type": "object",
+                                                "properties": {
+                                                    "name": {
+                                                        "type": "string"
+                                                    },
+                                                    "count": {
+                                                        "type": "integer"
+                                                    },
+                                                    "isRead": {
+                                                        "type": "boolean"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            },
+                            "hiddenMessageIds": {
+                                "type": "array",
+                                "items": {
+                                    "type": "integer"
+                                }
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "hide",
+                "type": "function",
+                "parameters": [
+                    {
+                        "name": "payload",
+                        "type": "object",
+                        "properties": {
+                            "tabId": {
+                                "type": "integer"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "refresh",
+                "type": "function",
+                "parameters": [
+                    {
+                        "name": "payload",
+                        "type": "object",
+                        "properties": {
+                            "tabId": {
+                                "type": "integer"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "debug",
+                "type": "function",
+                "parameters": [
+                    {
+                        "name": "payload",
+                        "type": "object",
+                        "properties": {
+                            "tabId": {
+                                "type": "integer"
+                            }
+                        }
+                    }
+                ],
+                "returns": {
+                    "type": "object",
+                    "properties": {
+                        "hasDoc": {
+                            "type": "boolean"
+                        },
+                        "isCardsView": {
+                            "type": "boolean"
+                        },
+                        "stripFound": {
+                            "type": "boolean"
+                        },
+                        "stripParent": {
+                            "type": "string"
+                        },
+                        "cardCount": {
+                            "type": "integer"
+                        }
+                    }
+                }
+            }
+        ]
+    }
+]

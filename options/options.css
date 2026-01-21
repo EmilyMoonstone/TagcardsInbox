@@ -1,0 +1,308 @@
+:root {
+  color-scheme: light dark;
+  font: menu;
+}
+
+body {
+  margin: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 20px;
+}
+
+header h1 {
+  margin: 0 0 6px 0;
+}
+
+.card {
+  border-radius: 16px;
+  padding: 16px;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+  border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.field.checkbox {
+  grid-auto-flow: column;
+  justify-content: start;
+  align-items: center;
+  gap: 8px;
+}
+
+.field .radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 16px;
+}
+
+.folder-list {
+  display: grid;
+  gap: 6px;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  background: color-mix(in srgb, currentColor 4%, transparent);
+  max-height: 200px;
+  overflow: auto;
+}
+
+.folder-list label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.folder-group {
+  display: grid;
+  gap: 6px;
+  padding: 6px 0;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 10%, transparent);
+}
+
+.folder-group:last-child {
+  border-bottom: none;
+}
+
+.folder-group-title {
+  font-weight: 600;
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+
+input, select {
+  font: inherit;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  background: color-mix(in srgb, currentColor 4%, transparent);
+  color: inherit;
+}
+
+.tag-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-chip {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  background: color-mix(in srgb, currentColor 8%, transparent);
+}
+
+.tag-chip button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.help-text {
+  margin: 0 0 12px 0;
+  opacity: 0.8;
+}
+
+.icon-config-list {
+  display: grid;
+  gap: 12px;
+}
+
+.icon-config-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  background: color-mix(in srgb, currentColor 4%, transparent);
+}
+
+.icon-preview {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  background-color: color-mix(in srgb, currentColor 40%, transparent);
+  background-image: var(--tagfoldercards-icon, none);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 16px 16px;
+}
+
+.icon-config-controls {
+  display: grid;
+  gap: 6px;
+}
+
+.icon-config-file {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.icon-config-file input[type="file"] {
+  font-size: 0.9em;
+}
+
+.icon-picker {
+  position: relative;
+}
+
+.icon-picker summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+.icon-picker summary::-webkit-details-marker {
+  display: none;
+}
+
+.icon-picker-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  background: color-mix(in srgb, currentColor 4%, transparent);
+}
+
+.icon-picker-list {
+  position: absolute;
+  z-index: 3;
+  margin-top: 6px;
+  padding: 6px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in srgb, currentColor 16%, transparent);
+  background: color-mix(in srgb, currentColor 6%, transparent);
+  backdrop-filter: blur(6px);
+  display: grid;
+  gap: 4px;
+  max-height: 220px;
+  overflow: auto;
+}
+
+.icon-picker-option {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+
+.icon-picker-option:hover,
+.icon-picker-option:focus-visible {
+  border-color: color-mix(in srgb, currentColor 20%, transparent);
+  background: color-mix(in srgb, currentColor 8%, transparent);
+}
+
+.preview {
+  min-height: 120px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px dashed color-mix(in srgb, currentColor 20%, transparent);
+}
+
+.preview .tb-tagcards-root {
+  position: static;
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.preview-source {
+  margin-top: 8px;
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+
+.preview [data-tagfoldercards] {
+  border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  border-radius: 16px;
+  padding: 12px;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+
+.preview [data-tagfoldercards] .card-container {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+}
+
+.preview [data-tagfoldercards] .recipient-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background-color: color-mix(in srgb, var(--tagfoldercards-accent, currentColor) 65%, transparent);
+  border: 1px solid color-mix(in srgb, var(--tagfoldercards-accent, currentColor) 85%, transparent);
+  background-image: var(--tagfoldercards-icon, none);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 18px 18px;
+}
+
+.preview [data-tagfoldercards] .thread-card-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.preview [data-tagfoldercards] .sender {
+  font-weight: 600;
+}
+
+.preview [data-tagfoldercards] .date {
+  margin-inline-start: auto;
+  opacity: 0.8;
+}
+
+.preview [data-tagfoldercards] .subject {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: var(--tb-tagcards-max-lines, 2);
+  overflow: hidden;
+}
+
+.preview [data-tagfoldercards] .sender-token {
+  display: inline;
+}
+
+.preview [data-tagfoldercards] .sender-style-chip .sender-token {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  background: color-mix(in srgb, currentColor 10%, transparent);
+  margin: 0 4px 4px 0;
+}
+
+.preview [data-tagfoldercards] .sender-token.is-read {
+  opacity: 0.6;
+}
